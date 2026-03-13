@@ -1,0 +1,5 @@
+{
+  "name": "CodeBuddy: Beginner Coding Helper",
+  "description": "An AI-powered coding assistant that helps beginners understand and fix errors in Python, C, C++, and Java code with simple, friendly explanations.",
+  "requestFramePermissions": []
+}
